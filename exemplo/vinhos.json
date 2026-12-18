@@ -1,0 +1,57 @@
+{
+  "dish": {
+    "name": "Grilled ribeye",
+    "protein": "beef",
+    "fat": 5,
+    "acidity": 1,
+    "spice": 1,
+    "sweetness": 1
+  },
+  "wines": [
+    {
+      "name": "Sparkling Brut",
+      "style": "sparkling",
+      "body": 2,
+      "acidity": 5,
+      "tannin": 0,
+      "sweetness": 1,
+      "alcohol_pct": 12
+    },
+    {
+      "name": "Sauvignon Blanc",
+      "style": "white",
+      "body": 2,
+      "acidity": 5,
+      "tannin": 0,
+      "sweetness": 1,
+      "alcohol_pct": 12.5
+    },
+    {
+      "name": "Dry Rosé",
+      "style": "rose",
+      "body": 2,
+      "acidity": 4,
+      "tannin": 1,
+      "sweetness": 1,
+      "alcohol_pct": 12
+    },
+    {
+      "name": "Cabernet Sauvignon",
+      "style": "red",
+      "body": 5,
+      "acidity": 3,
+      "tannin": 5,
+      "sweetness": 1,
+      "alcohol_pct": 14
+    },
+    {
+      "name": "Pinot Noir",
+      "style": "red",
+      "body": 3,
+      "acidity": 4,
+      "tannin": 2,
+      "sweetness": 1,
+      "alcohol_pct": 13
+    }
+  ]
+}
